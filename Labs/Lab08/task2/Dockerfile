@@ -1,5 +1,5 @@
 FROM ubuntu
-LABEL maintainer="sidraliaqat204@gmail.com"
+LABEL maintainer="dehr44058@gmail.com"
 RUN apt-get update && apt-get install -y python3
 ENV PAGE_TITLE="DevOps"
 WORKDIR /app
