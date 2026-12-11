@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Student** | [YOUR FULL NAME] |
-| **Registration No.** | [YOUR REGISTRATION NUMBER] |
+| **Student** | [sadia] |
+| **Registration No.** | [2023-BCS-075] |
 | **GitHub Username** | sadia612 |
 | **Docker Hub Username** | sadia612 |
 | **Execution environment** | Ubuntu server (`sadia612@ubuntu`, IP `192.168.72.129`) |
